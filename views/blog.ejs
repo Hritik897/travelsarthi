@@ -1,0 +1,234 @@
+  <%- include('partials/header') %>
+<style>
+    /*--------------------------------------------------------------
+    # General Section Styling
+    --------------------------------------------------------------*/
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background-color: #f8f9fa;
+    }
+
+    .section {
+      padding: 60px 0;
+      overflow: hidden;
+    }
+
+    /*--------------------------------------------------------------
+    # Section Title
+    # (Matches the style from your "Why Choose Us?" example)
+    --------------------------------------------------------------*/
+    .section-title {
+      text-align: left;
+      padding-bottom: 30px;
+      position: relative;
+    }
+
+    .section-title h2 {
+      font-size: 32px;
+      font-weight: 700;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+      padding-bottom: 20px;
+      position: relative;
+      color: #333;
+    }
+
+    .section-title h2::after {
+      content: '';
+      position: absolute;
+      display: block;
+      width: 50px;
+      height: 3px;
+      background: #0d6efd;
+      /* Bootstrap primary color */
+      bottom: 0;
+    }
+
+    .section-title p {
+      margin-bottom: 0;
+      color: #555;
+    }
+
+
+    /*--------------------------------------------------------------
+    # Services Section (The new card section)
+    --------------------------------------------------------------*/
+    .services .card {
+      border: none;
+      border-radius: 10px;
+      
+      height: 100%; /* Makes all cards in a row the same height */
+    }
+
+    .services .card-img-top {
+      border-top-left-radius: 10px;
+      border-top-right-radius: 10px;
+      aspect-ratio: 16/10; /* Gives images a consistent shape */
+      object-fit: cover;
+    }
+
+    .services .p-3 {
+      padding: 25px;
+    }
+
+    .services .card-title {
+      font-size: 20px;
+      font-weight: 700;
+      margin-bottom: 15px;
+    }
+
+    .services .card-title a {
+      color: #333;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    .services .card-title a:hover {
+      color: #0d6efd;
+    }
+
+    .services .card-text {
+      color: #666;
+      font-size: 15px;
+      margin-bottom: 20px;
+    }
+
+    .services .read-more {
+      font-weight: 600;
+      color: #0d6efd;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      transition: color 0.3s;
+    }
+
+    .services .read-more i {
+      margin-left: 5px;
+      font-size: 16px;
+    }
+
+    .services .read-more:hover {
+      color: #0a58ca;
+    }
+  </style>
+
+
+ 
+
+ 
+
+  <main class="main">
+
+    
+     <section id="services" class="services section">
+
+    <div class="container section-title" data-aos="fade-up">
+      <h2>Top Travel Stories</h2>
+      <p>Explore our range of travel solutions designed just for you.</p>
+    </div>
+    <div class="container">
+
+      <div class="row gy-4">
+
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+          <div class="card">
+            <img src="/img/Andaman/Andaman/Cellular-Jail-.jpg" class="card-img-top" alt="Domestic Tours">
+            <div class="p-3">
+              <h5 class="card-title"><a href="#">Domestic Tours</a></h5>
+              <p class="card-text">Discover the hidden gems in your own backyard. We offer curated experiences across the most beautiful local destinations.</p>
+              <a href="/blogdetails" class="read-more">Read More <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+          <div class="card">
+            <img src="/img/Andaman/Andaman/Cellular-Jail-.jpg" class="card-img-top" alt="International Tours">
+            <div class="p-3">
+              <h5 class="card-title"><a href="#">International Tours</a></h5>
+              <p class="card-text">From exotic beaches to historic cities, our international packages cover the globe. Let us plan your perfect getaway.</p>
+              <a href="#" class="read-more">Read More <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+          <div class="card">
+            <img src="/img/Andaman/Andaman/Cellular-Jail-.jpg" class="card-img-top" alt="Corporate Tours">
+            <div class="p-3">
+              <h5 class="card-title"><a href="#">Corporate Tours</a></h5>
+              <p class="card-text">Elevate your team with our professional corporate travel services, from off-site meetings to incentive trips and team-building.</p>
+              <a href="#" class="read-more">Read More <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
+          <div class="card">
+            <img src="/img/Andaman/Andaman/Cellular-Jail-.jpg" class="card-img-top" alt="Group Travel">
+            <div class="p-3">
+              <h5 class="card-title"><a href="#">Group & Family Tours</a></h5>
+              <p class="card-text">Custom packages for creating memories. We handle all the details for your family reunion or group getaway.</p>
+              <a href="#" class="read-more">Read More <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+          <div class="card">
+            <img src="/img/Andaman/Andaman/Cellular-Jail-.jpg" class="card-img-top" alt="Corporate Tours">
+            <div class="p-3">
+              <h5 class="card-title"><a href="#">Corporate Tours</a></h5>
+              <p class="card-text">Elevate your team with our professional corporate travel services, from off-site meetings to incentive trips and team-building.</p>
+              <a href="#" class="read-more">Read More <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>  <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+          <div class="card">
+            <img src="/img/Andaman/Andaman/Cellular-Jail-.jpg" class="card-img-top" alt="Corporate Tours">
+            <div class="p-3">
+              <h5 class="card-title"><a href="#">Corporate Tours</a></h5>
+              <p class="card-text">Elevate your team with our professional corporate travel services, from off-site meetings to incentive trips and team-building.</p>
+              <a href="#" class="read-more">Read More <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>  <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+          <div class="card">
+            <img src="/img/Andaman/Andaman/Cellular-Jail-.jpg" class="card-img-top" alt="Corporate Tours">
+            <div class="p-3">
+              <h5 class="card-title"><a href="#">Corporate Tours</a></h5>
+              <p class="card-text">Elevate your team with our professional corporate travel services, from off-site meetings to incentive trips and team-building.</p>
+              <a href="#" class="read-more">Read More <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>  <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+          <div class="card">
+            <img src="/img/Andaman/Andaman/Cellular-Jail-.jpg" class="card-img-top" alt="Corporate Tours">
+            <div class="p-3">
+              <h5 class="card-title"><a href="#">Corporate Tours</a></h5>
+              <p class="card-text">Elevate your team with our professional corporate travel services, from off-site meetings to incentive trips and team-building.</p>
+              <a href="#" class="read-more">Read More <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>  <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+          <div class="card">
+            <img src="/img/Andaman/Andaman/Cellular-Jail-.jpg" class="card-img-top" alt="Corporate Tours">
+            <div class="p-3">
+              <h5 class="card-title"><a href="#">Corporate Tours</a></h5>
+              <p class="card-text">Elevate your team with our professional corporate travel services, from off-site meetings to incentive trips and team-building.</p>
+              <a href="#" class="read-more">Read More <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+        
+        </div>
+
+    </div>
+
+  </section>
+    
+    
+  </main>
+
+   <%- include('partials/footer') %>
